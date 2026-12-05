@@ -32,3 +32,5 @@ Hardware control is firmware-specific and may require a supported system service
 ## License
 
 MIT
+
+Build workflow trigger checked: Android APK builds on pushes to `main`.
